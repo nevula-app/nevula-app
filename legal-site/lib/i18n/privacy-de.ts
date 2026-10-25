@@ -367,7 +367,7 @@ export const privacyDeSections: PrivacySection[] = [
     blocks: [
       {
         type: 'p',
-        text: 'NEVULA Technologies LTD\n[Anschrift des Verantwortlichen]',
+        text: 'NEVULA Technologies LTD\n\n',
       },
     ],
   },

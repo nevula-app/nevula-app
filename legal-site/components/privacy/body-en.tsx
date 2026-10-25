@@ -384,7 +384,9 @@ export function PrivacyBodyEn({
         <p>
           NEVULA Technologies LTD
           <br />
-          [Anschrift des Verantwortlichen]
+          
+          <br />
+          
         </p>
       </section>
     </>
