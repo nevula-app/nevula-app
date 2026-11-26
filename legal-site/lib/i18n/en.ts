@@ -270,7 +270,7 @@ export const en: Messages = {
     contactTitle: 'Contact',
     email: 'Email: nevula.support@proton.me',
     operatorTitle: 'Operator',
-    operator: 'NEVULA Technologies LTD\n\n',
+    operator: 'NEVULA Technologies LTD',
   },
   privacy: {
     kicker: 'LEGAL',

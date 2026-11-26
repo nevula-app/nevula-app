@@ -383,10 +383,6 @@ export function PrivacyBodyEn({
         <h2>19. Who is responsible</h2>
         <p>
           NEVULA Technologies LTD
-          <br />
-          
-          <br />
-          
         </p>
       </section>
     </>
